@@ -9,11 +9,11 @@ Blinks an LED on and off every second using an Arduino Uno.
 ## Components
 - Arduino Uno R3
 - Red LED
-- 220 Ω resistor
+- 1 kΩ resistor
 - Breadboard + jumper wires
 
 ## How it works
-- Digital pin 3 → 220 Ω resistor → LED anode (+) → LED cathode (−) → GND
+- Digital pin 3 → 1 kΩ resistor → LED anode (+) → LED cathode (−) → GND
 - The resistor limits current so the LED and the pin aren't damaged
 - The code sets the pin HIGH (LED on) for 0.5 s, then LOW (LED off) for 0.5 s, in a loop
 
